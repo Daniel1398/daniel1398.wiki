@@ -1,1 +1,0 @@
-![](http://varievo.com/wp-content/uploads/Dinheiro-extra.jpg)
