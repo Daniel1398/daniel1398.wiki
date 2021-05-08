@@ -1,1 +1,1 @@
-Sites para ganhar dinheiro na internet: Conheça os principais para aumentar sua renda!
+![](http://varievo.com/wp-content/uploads/Dinheiro-extra.jpg)
