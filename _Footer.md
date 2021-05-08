@@ -1,1 +1,1 @@
-https://teaserfast.ru/u/danielduarte![melhores site para ganha no payeer](https://images.app.goo.gl/uoRqnDNCf3B3ReWAA)
+![melhores site para ganha no payeer](https://images.app.goo.gl/uoRqnDNCf3B3ReWAA)
