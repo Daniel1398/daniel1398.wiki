@@ -1,4 +1,4 @@
-Se você está pensando em outras formas de conseguir renda extra para atingir suas metas, saiba que está no caminho certo! No entanto, demoramos muito para perceber que isso pode ser mais fácil do que imaginamos e, uma dessas maneiras, é usar sites para ganhar dinheiro na internet. 
+![](http://varievo.com/wp-content/uploads/Dinheiro-extra.jpg)Se você está pensando em outras formas de conseguir renda extra para atingir suas metas, saiba que está no caminho certo! No entanto, demoramos muito para perceber que isso pode ser mais fácil do que imaginamos e, uma dessas maneiras, é usar sites para ganhar dinheiro na internet. 
 
 Sites para pesquisas de produtos que, em troca, oferecem um valor para quem participa, assim como sites de trabalhos temporários e lojas virtuais têm crescido bastante.
 
