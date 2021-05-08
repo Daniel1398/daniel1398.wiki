@@ -1,1 +1,1 @@
-https://images.app.goo.gl/uoRqnDNCf3B3ReWAA
+https://teaserfast.ru/u/danielduarte
