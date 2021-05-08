@@ -7,4 +7,4 @@ Além disso, ocupam espaço na vida das pessoas que participam e já consideram 
 Então, se você também quer ser uma dessas pessoas e busca aumentar a sua renda, mas ainda não sabe como, fique tranquilo.
 
 Nesse artigo, vamos mostrar tudo o que você precisa saber a respeito dos sites para ganhar dinheiro online e que podem ser úteis para sua vida.Welcome to the daniel1398 wiki!
-![ganha muito facil](http://varievo.com/wp-content/uploads/Dinheiro-extra.jpg)melor extencao  https://teaserfast.ru/u/danielduarte
+![ganha muito facil](http://varievo.com/wp-content/uploads/Dinheiro-extra.jpg) https://comoinvestir.thecap.com.br/wp-content/uploads/2020/11/5-dicas-para-sobrar-dinheiro-e-comecar-a-investir.jpg vou deixa uma lista dos melhores site para ganhar no free
